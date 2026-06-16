@@ -1,0 +1,13 @@
+<div>
+  <h1>Pokémon List</h1>
+  <button (click)="prevPage()" [disabled]="currentPage() === 0">
+    Anterior
+  </button>
+  <span style="margin: 0 10px;"><b>Página {{ currentPage() + 1 }}</b></span>
+  <button (click)="nextPage()">Siguiente</button>
+  <ul>
+    <li *ngFor="let pokemon of pokemons">
+      {{ pokemon.name }}
+    </li>
+  </ul>
+</div>
